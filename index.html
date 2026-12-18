@@ -1,0 +1,660 @@
+<!DOCTYPE html>
+<html lang="uk">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>IK Studio | Створення сайтів для бізнесу</title>
+
+  <meta name="description"
+    content="IK Studio — розробка сучасних сайтів для бізнесу. Landing Page, сайти-візитки, адаптивний дизайн та веброзробка.">
+
+  <meta name="theme-color" content="#0b0b0f">
+
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+
+  <script src="./js/translations.js" defer></script>
+  <script src="./js/script.js" defer></script>
+</head>
+
+<body>
+
+  <!-- HEADER -->
+  <header class="header">
+
+    <div class="container header-content">
+
+      <a href="#home" class="logo">
+        IK<span>Studio.</span>
+      </a>
+
+      <nav class="nav" id="nav">
+        <a href="#home" data-i18n="nav.home">Головна</a>
+        <a href="#about" data-i18n="nav.about">Про мене</a>
+        <a href="#projects" data-i18n="nav.projects">Проєкти</a>
+        <a href="#services" data-i18n="nav.services">Послуги</a>
+        <a href="#contact" data-i18n="nav.contact">Контакти</a>
+      </nav>
+
+      <a href="#contact" class="header-btn" data-i18n="nav.cta">
+        Обговорити проєкт
+      </a>
+
+      <!-- LANGUAGE SWITCHER -->
+      <div class="language-switcher" role="group" aria-label="Website language">
+
+        <button type="button" class="lang-btn active" data-lang="uk" aria-pressed="true">
+          UA
+        </button>
+
+        <span aria-hidden="true">/</span>
+
+        <button type="button" class="lang-btn" data-lang="en" aria-pressed="false">
+          EN
+        </button>
+
+      </div>
+
+      <button class="burger" id="burger" type="button" aria-label="Відкрити меню" aria-controls="nav"
+        aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+    </div>
+
+  </header>
+
+  <main>
+
+    <!-- HERO -->
+    <section class="hero" id="home">
+
+      <div class="container hero-content">
+
+        <div class="hero-badge">
+          <span class="status-dot"></span>
+
+          <span data-i18n="hero.badge">
+            Веброзробка для вашого бізнесу
+          </span>
+        </div>
+
+        <h1>
+          <span data-i18n="hero.line1">Створюю сайти,</span>
+          <br>
+          <span data-i18n="hero.line2">які вражають.</span>
+        </h1>
+
+        <!-- AVATAR -->
+        <div class="hero-avatar">
+          <img src="images/me.jpg" alt="Ілля — веброзробник IK Studio">
+        </div>
+
+        <p class="hero-description" data-i18n="hero.desc">
+          Привіт! Я Ілля, веброзробник.
+          Створюю сучасні, швидкі та адаптивні сайти,
+          які допомагають бізнесу презентувати свої
+          послуги в інтернеті.
+        </p>
+
+        <div class="hero-buttons">
+
+          <a href="#projects" class="btn btn-primary">
+            <span data-i18n="hero.work">
+              Переглянути роботи
+            </span>
+
+            <span aria-hidden="true">↗</span>
+          </a>
+
+          <a href="#contact" class="btn btn-outline">
+            <span data-i18n="hero.contact">
+              Зв'язатися зі мною
+            </span>
+          </a>
+
+        </div>
+
+        <div class="hero-bottom">
+          <span>HTML</span>
+          <span>CSS</span>
+          <span>JavaScript</span>
+          <span>React</span>
+        </div>
+
+      </div>
+
+      <div class="hero-decoration" aria-hidden="true"></div>
+
+    </section>
+
+    <!-- ABOUT -->
+    <section class="about section" id="about">
+
+      <div class="container about-content">
+
+        <div class="about-left">
+
+          <p class="section-label" data-i18n="about.label">
+            01 / ПРО МЕНЕ
+          </p>
+
+          <h2>
+            <span data-i18n="about.title1">
+              Не просто сайт.
+            </span>
+
+            <span data-i18n="about.title2">
+              Цифрове обличчя бізнесу.
+            </span>
+          </h2>
+
+        </div>
+
+        <div class="about-right">
+
+          <p data-i18n="about.p1">
+            Мене звати Ілля. Я займаюся веброзробкою
+            та створенням сучасних сайтів для малого
+            й середнього бізнесу.
+          </p>
+
+          <p data-i18n="about.p2">
+            Моя мета — створювати не просто красиві
+            сторінки, а зручні рішення, які допомагають
+            представити бізнес, його послуги та переваги.
+          </p>
+
+          <p data-i18n="about.p3">
+            У роботі використовую HTML, CSS,
+            JavaScript, React та сучасні AI-інструменти.
+          </p>
+
+          <a href="#contact" class="text-link">
+
+            <span data-i18n="about.cta">
+              Давайте створимо щось круте
+            </span>
+
+            <span aria-hidden="true">↗</span>
+
+          </a>
+
+        </div>
+
+      </div>
+
+    </section>
+
+    <!-- PROJECTS -->
+    <section class="projects section" id="projects">
+
+      <div class="container">
+
+        <div class="section-heading">
+
+          <div>
+
+            <p class="section-label" data-i18n="projects.label">
+              02 / ПОРТФОЛІО
+            </p>
+
+            <h2>
+              <span data-i18n="projects.title1">
+                Обрані
+              </span>
+
+              <span data-i18n="projects.title2">
+                проєкти.
+              </span>
+            </h2>
+
+          </div>
+
+          <p data-i18n="projects.intro">
+            Демонстраційні роботи, які показують
+            мій підхід до дизайну та розробки сайтів.
+          </p>
+
+        </div>
+
+        <div class="projects-grid">
+
+          <!-- PROJECT 1 -->
+          <article class="project-card">
+
+            <div class="project-image">
+
+              <img src="./images/barbershop.webp.png" alt="Демонстраційний сайт TT Barbershop" loading="lazy">
+
+              <span class="project-number">01</span>
+
+            </div>
+
+            <div class="project-info">
+
+              <div class="project-category">
+                LANDING PAGE / BARBERSHOP
+              </div>
+
+              <h3>TT Barbershop</h3>
+
+              <p data-i18n="project1.desc">
+                Сучасний сайт барбершопу
+                з темним дизайном, галереєю робіт,
+                інформацією про послуги
+                та кнопками запису.
+              </p>
+
+              <div class="project-tags">
+                <span>React</span>
+                <span>TypeScript</span>
+                <span>Tailwind CSS</span>
+              </div>
+
+              <a href="https://ttbarbershop.lovable.app/" target="_blank" rel="noopener noreferrer"
+                class="project-link">
+
+                <span data-i18n="projects.view">
+                  Переглянути сайт
+                </span>
+
+                <span aria-hidden="true">↗</span>
+
+              </a>
+
+            </div>
+
+          </article>
+
+          <!-- PROJECT 2 -->
+          <article class="project-card">
+
+            <div class="project-image">
+
+              <img src="./images/bloom-flowers.webp.png" alt="Демонстраційний сайт BLOOM FLOWERS" loading="lazy">
+
+              <span class="project-number">02</span>
+
+            </div>
+
+            <div class="project-info">
+
+              <div class="project-category">
+                LANDING PAGE / FLOWER SHOP
+              </div>
+
+              <h3>BLOOM FLOWERS</h3>
+
+              <p data-i18n="project2.desc">
+                Елегантний сайт квіткової студії
+                з каталогом букетів, адаптивним
+                дизайном, анімаціями та інтерактивним
+                вікном замовлення.
+              </p>
+
+              <div class="project-tags">
+                <span>HTML</span>
+                <span>CSS</span>
+                <span>JavaScript</span>
+              </div>
+
+              <a href="https://devdruids.github.io/BloomFlowers/" target="_blank" rel="noopener noreferrer"
+                class="project-link">
+
+                <span data-i18n="projects.view">
+                  Переглянути сайт
+                </span>
+
+                <span aria-hidden="true">↗</span>
+
+              </a>
+
+            </div>
+
+          </article>
+
+        </div>
+
+        <p class="projects-note" data-i18n="projects.note">
+          * Представлені роботи є демонстраційними проєктами.
+        </p>
+
+      </div>
+
+    </section>
+
+    <!-- SERVICES -->
+    <section class="services section" id="services">
+
+      <div class="container">
+
+        <div class="section-heading">
+
+          <div>
+
+            <p class="section-label" data-i18n="services.label">
+              03 / ПОСЛУГИ
+            </p>
+
+            <h2>
+              <span data-i18n="services.title1">
+                Що я
+              </span>
+
+              <span data-i18n="services.title2">
+                пропоную.
+              </span>
+            </h2>
+
+          </div>
+
+        </div>
+
+        <div class="services-list">
+
+          <!-- SERVICE 1 -->
+          <article class="service-item">
+
+            <span class="service-number">01</span>
+
+            <div class="service-content">
+
+              <h3 data-i18n="service1.title">
+                Landing Page
+              </h3>
+
+              <p data-i18n="service1.desc">
+                Сучасний односторінковий сайт
+                для презентації бізнесу,
+                послуг або продукту.
+              </p>
+
+            </div>
+
+            <span class="service-arrow" aria-hidden="true">↗</span>
+
+          </article>
+
+          <!-- SERVICE 2 -->
+          <article class="service-item">
+
+            <span class="service-number">02</span>
+
+            <div class="service-content">
+
+              <h3 data-i18n="service2.title">
+                Сайт-візитка
+              </h3>
+
+              <p data-i18n="service2.desc">
+                Компактний сайт із необхідною
+                інформацією про компанію,
+                послуги та контакти.
+              </p>
+
+            </div>
+
+            <span class="service-arrow" aria-hidden="true">↗</span>
+
+          </article>
+
+          <!-- SERVICE 3 -->
+          <article class="service-item">
+
+            <span class="service-number">03</span>
+
+            <div class="service-content">
+
+              <h3 data-i18n="service3.title">
+                Адаптивний дизайн
+              </h3>
+
+              <p data-i18n="service3.desc">
+                Зручне відображення сайту
+                на смартфонах, планшетах
+                і комп'ютерах.
+              </p>
+
+            </div>
+
+            <span class="service-arrow" aria-hidden="true">↗</span>
+
+          </article>
+
+          <!-- SERVICE 4 -->
+          <article class="service-item">
+
+            <span class="service-number">04</span>
+
+            <div class="service-content">
+
+              <h3 data-i18n="service4.title">
+                Оновлення сайтів
+              </h3>
+
+              <p data-i18n="service4.desc">
+                Покращення зовнішнього вигляду,
+                адаптивності та зручності
+                існуючих вебсторінок.
+              </p>
+
+            </div>
+
+            <span class="service-arrow" aria-hidden="true">↗</span>
+
+          </article>
+
+        </div>
+
+      </div>
+
+    </section>
+
+    <!-- PROCESS -->
+    <section class="process section" id="process">
+
+      <div class="container">
+
+        <div class="section-heading">
+
+          <div>
+
+            <p class="section-label" data-i18n="process.label">
+              04 / ПРОЦЕС
+            </p>
+
+            <h2>
+              <span data-i18n="process.title1">
+                Як ми
+              </span>
+
+              <span data-i18n="process.title2">
+                працюємо.
+              </span>
+            </h2>
+
+          </div>
+
+        </div>
+
+        <div class="process-grid">
+
+          <!-- STEP 1 -->
+          <div class="process-step">
+
+            <span>01</span>
+
+            <h3 data-i18n="step1.title">
+              Обговорення
+            </h3>
+
+            <p data-i18n="step1.desc">
+              Дізнаюся про ваш бізнес,
+              цілі та побажання до сайту.
+            </p>
+
+          </div>
+
+          <!-- STEP 2 -->
+          <div class="process-step">
+
+            <span>02</span>
+
+            <h3 data-i18n="step2.title">
+              Дизайн
+            </h3>
+
+            <p data-i18n="step2.desc">
+              Підбираю стиль, кольори
+              та структуру майбутнього сайту.
+            </p>
+
+          </div>
+
+          <!-- STEP 3 -->
+          <div class="process-step">
+
+            <span>03</span>
+
+            <h3 data-i18n="step3.title">
+              Розробка
+            </h3>
+
+            <p data-i18n="step3.desc">
+              Створюю сайт, додаю
+              інтерактивність та адаптивність.
+            </p>
+
+          </div>
+
+          <!-- STEP 4 -->
+          <div class="process-step">
+
+            <span>04</span>
+
+            <h3 data-i18n="step4.title">
+              Запуск
+            </h3>
+
+            <p data-i18n="step4.desc">
+              Перевіряю роботу сайту
+              та допомагаю з публікацією.
+            </p>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </section>
+
+    <!-- CONTACT -->
+    <section class="contact section" id="contact">
+
+      <div class="container contact-content">
+
+        <p class="section-label" data-i18n="contact.label">
+          05 / КОНТАКТИ
+        </p>
+
+        <h2>
+          <span data-i18n="contact.title1">
+            Маєш ідею?
+          </span>
+
+          <br>
+
+          <span data-i18n="contact.title2">
+            Давай реалізуємо.
+          </span>
+        </h2>
+
+        <p class="contact-description" data-i18n="contact.desc">
+          Потрібен сайт для твого бізнесу?
+          Напиши мені, і ми обговоримо
+          ідею, дизайн та можливості реалізації.
+        </p>
+
+        <div class="contact-buttons">
+
+          <a href="https://www.instagram.com/illia.digitalweb?knvt=bWlvbzY1cmtza292&utm_source=qr" target="_blank"
+            rel="noopener noreferrer" class="btn btn-primary contact-instagram">
+
+            <span data-i18n="contact.button">
+              Написати в Instagram
+            </span>
+
+            <span aria-hidden="true">↗</span>
+
+          </a>
+
+        </div>
+
+      </div>
+
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+
+    <div class="container footer-content">
+
+      <div class="footer-brand">
+
+        <a href="#home" class="logo">
+          IK<span>Studio.</span>
+        </a>
+
+        <p data-i18n="footer.tag">
+          Створення сучасних сайтів для бізнесу.
+        </p>
+
+      </div>
+
+      <div class="footer-links">
+
+        <a href="#home" data-i18n="nav.home">
+          Головна
+        </a>
+
+        <a href="#projects" data-i18n="nav.projects">
+          Проєкти
+        </a>
+
+        <a href="#services" data-i18n="nav.services">
+          Послуги
+        </a>
+
+        <a href="#contact" data-i18n="nav.contact">
+          Контакти
+        </a>
+
+      </div>
+
+      <div class="footer-bottom">
+
+        <p data-i18n="footer.copy">
+          © 2026 IK Studio. Всі права захищені.
+        </p>
+
+        <a href="#home" data-i18n="footer.top">
+          Повернутися нагору ↑
+        </a>
+
+      </div>
+
+    </div>
+
+  </footer>
+
+</body>
+
+</html>
